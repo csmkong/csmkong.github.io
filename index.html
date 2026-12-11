@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>네모 키우기</title>
+<meta name="description" content="잡초를 뽑고 해충을 쫓아 모은 픽셀로 고양이 네모를 키우고, 나만의 네모판을 꾸미는 캐주얼 게임">
+<meta property="og:title" content="네모 키우기">
+<meta property="og:description" content="잡초를 뽑고 해충을 쫓아 모은 픽셀로 고양이 네모를 키우고, 나만의 네모판을 꾸미는 캐주얼 게임">
+<meta property="og:image" content="images/feature.png">
+<link rel="icon" href="images/icon.png">
+<style>
+  :root {
+    --green: #3d6b3d;
+    --grass: #8cce87;
+    --grass-light: #e8f5e4;
+    --ink: #2e2a3b;
+    --sky: #dceffa;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+    color: var(--ink);
+    background: var(--sky);
+    line-height: 1.7;
+    word-break: keep-all;
+  }
+  img.pixel { image-rendering: pixelated; }
+  header {
+    text-align: center;
+    padding: 48px 16px 32px;
+  }
+  header .icon {
+    width: 128px;
+    height: 128px;
+    border-radius: 28px;
+    box-shadow: 0 4px 0 rgba(46, 42, 59, 0.25);
+  }
+  h1 { font-size: 2.2rem; margin: 16px 0 4px; }
+  .tagline { font-size: 1.1rem; margin: 0 auto 24px; max-width: 560px; }
+  .play {
+    display: inline-block;
+    background: var(--green);
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 14px 32px;
+    border-radius: 999px;
+    box-shadow: 0 4px 0 #24442a;
+  }
+  .play:active { transform: translateY(2px); box-shadow: 0 2px 0 #24442a; }
+  main { background: var(--grass-light); }
+  section { max-width: 880px; margin: 0 auto; padding: 40px 16px; }
+  h2 {
+    font-size: 1.5rem;
+    margin: 0 0 16px;
+    padding-left: 12px;
+    border-left: 8px solid var(--grass);
+  }
+  .feature {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    margin: 28px 0;
+  }
+  .feature:nth-child(odd) { flex-direction: row-reverse; }
+  .feature img {
+    width: 200px;
+    flex: none;
+    border-radius: 16px;
+    border: 4px solid var(--ink);
+    background: #fff;
+  }
+  .feature h3 { margin: 0 0 8px; font-size: 1.25rem; }
+  .feature ul { margin: 0; padding-left: 20px; }
+  .banner { width: 100%; border-radius: 16px; display: block; }
+  .points { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+  .point {
+    background: #fff;
+    border: 3px solid var(--ink);
+    border-radius: 14px;
+    padding: 16px;
+  }
+  .point b { display: block; margin-bottom: 4px; }
+  footer {
+    text-align: center;
+    padding: 32px 16px 48px;
+    font-size: 0.95rem;
+  }
+  footer a { color: var(--green); }
+  @media (max-width: 600px) {
+    .feature, .feature:nth-child(odd) { flex-direction: column; text-align: left; }
+    .feature img { width: 70%; max-width: 260px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <img class="icon" src="images/icon.png" alt="네모 키우기 앱 아이콘">
+  <h1>네모 키우기</h1>
+  <p class="tagline">잡초를 뽑고 해충을 쫓아 모은 픽셀로 고양이 네모를 키우고, 나만의 네모판을 꾸미는 캐주얼 게임</p>
+  <a class="play" href="https://play.google.com/store/apps/details?id=com.csmkong.neki">Google Play에서 받기</a>
+</header>
+
+<main>
+  <section>
+    <img class="banner" src="images/feature.png" alt="잡초 뽑고 해충 잡고, 나만의 네모 키우기">
+  </section>
+
+  <section>
+    <h2>작은 네모가 고양이로 자라요</h2>
+    <div class="features">
+      <div class="feature">
+        <img src="images/home.png" alt="홈 화면: 네모판 위의 네모">
+        <div>
+          <h3>네모 키우기</h3>
+          <ul>
+            <li>홈의 네모판 위 빈 자리에 첫 친구 네모를 무료로 분양 받아요.</li>
+            <li>치즈, 고등어, 러시안블루, 샴, 먼치킨 등 16가지 고양이 네모 중 누가 올지는 비밀이에요.</li>
+            <li>모은 픽셀로 성장시키면 네모난 모양에서 10단계 고양이까지 조금씩 자라요.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="feature">
+        <img src="images/room.png" alt="네모의 방">
+        <div>
+          <h3>네모의 방</h3>
+          <ul>
+            <li>내가 꾸민 네모판이 방바닥이 되고, 네모가 그 위를 통통 뛰어다녀요.</li>
+            <li>바닥을 누르면 네모가 그곳으로 뛰어가고, 네모를 누르면 하트를 보여 줘요.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="feature">
+        <img src="images/weeding.png" alt="잡초 제거 게임: 울타리 위의 네모와 씨앗 자루">
+        <div>
+          <h3>잡초 제거</h3>
+          <ul>
+            <li>밭에 자라는 잡초를 눌러 뽑고, 작물은 지켜 열매를 거둬요.</li>
+            <li>3초 안에 이어 뽑으면 콤보! 보상이 최대 3배가 돼요.</li>
+            <li>물 조리개로 식물을 키우고, 씨앗 자루를 누르면 네모가 빈칸에 씨앗을 뿌려 줘요.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="feature">
+        <img src="images/hunt.png" alt="해충 사냥 게임">
+        <div>
+          <h3>해충 사냥</h3>
+          <ul>
+            <li>밭으로 내려오는 해충을 누르거나 손가락으로 그어 쫓아내요.</li>
+            <li>5웨이브마다 큰 보스가 나와요.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="feature">
+        <img src="images/decorate.png" alt="네모판 꾸미기">
+        <div>
+          <h3>네모판 꾸미기</h3>
+          <ul>
+            <li>네모판을 나누면 칸이 늘어나요. 1칸에서 시작해 64칸까지 키울 수 있어요.</li>
+            <li>24가지 색상 조각으로 원하는 칸을 칠해요. 색은 언제든 무료로 바꿀 수 있어요.</li>
+            <li>네모판을 나눌수록 공격력이, 조각을 넣을수록 행동력이 늘어나요.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>편하게 즐겨요</h2>
+    <div class="points">
+      <div class="point"><b>회원가입 없이</b>설치하고 바로 시작해요.</div>
+      <div class="point"><b>광고는 원할 때만</b>보상형 광고만 있어요. 보지 않아도 끝까지 즐길 수 있어요.</div>
+      <div class="point"><b>처음이라도 괜찮아요</b>튜토리얼에서 손가락이 누를 곳을 알려 줘요.</div>
+      <div class="point"><b>인터넷 없이도</b>광고를 빼면 인터넷 연결 없이도 할 수 있어요.</div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p><a href="https://play.google.com/store/apps/details?id=com.csmkong.neki">Google Play에서 받기</a>
+  · <a href="https://sites.google.com/view/nemo-privacy">개인정보처리방침</a></p>
+  <p>문의: <a href="mailto:csmkong@naver.com">csmkong@naver.com</a></p>
+  <p>© 2026 csmkong</p>
+</footer>
+
+</body>
+</html>
